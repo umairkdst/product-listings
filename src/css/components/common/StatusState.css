@@ -1,0 +1,29 @@
+.status-state {
+  border-radius: 8px;
+  padding: 12px;
+  margin: 12px 0;
+}
+
+.status-loading {
+  background: #eef2ff;
+  color: #1d4ed8;
+}
+
+.status-error {
+  background: #fff1f2;
+  color: #be123c;
+}
+
+.status-empty {
+  background: #f8fafc;
+  color: #475569;
+}
+
+.status-retry-btn {
+  margin-top: 10px;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+}

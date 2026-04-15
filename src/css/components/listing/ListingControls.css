@@ -1,0 +1,37 @@
+.listing-controls {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.listing-control-group {
+  display: grid;
+  gap: 6px;
+}
+
+.listing-control-search {
+  flex: 1;
+  min-width: 200px;
+}
+
+.listing-control-sort {
+  min-width: 190px;
+}
+
+.listing-control-page-size {
+  min-width: 160px;
+}
+
+.listing-control-label {
+  font-size: 12px;
+  color: #475569;
+  font-weight: 600;
+}
+
+.listing-control-input {
+  padding: 0.6rem 1rem;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 14px;
+}

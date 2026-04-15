@@ -1,0 +1,135 @@
+.app-shell {
+  min-height: 100vh;
+  background: #f8fafc;
+  display: flex;
+}
+
+.app-sidebar {
+  width: 220px;
+  background: #0f172a;
+  padding: 1.75rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 20;
+}
+
+.app-logo {
+  font-weight: 800;
+  font-size: 19px;
+  color: #ffffff;
+  margin-bottom: 28px;
+  letter-spacing: -0.03em;
+}
+
+.app-logo span {
+  color: #f59e0b;
+}
+
+.sidebar-tab {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+}
+
+.sidebar-tab.active {
+  background: #f59e0b;
+  color: #0f172a;
+}
+
+.sidebar-tab-label {
+  flex: 1;
+}
+
+.sidebar-tab-badge {
+  font-size: 10px;
+  opacity: 0.7;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 1px 6px;
+  border-radius: 10px;
+}
+
+.sidebar-tab.active .sidebar-tab-badge {
+  background: rgba(0, 0, 0, 0.15);
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 16px;
+}
+
+.sidebar-footer-title {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.45);
+  margin-bottom: 8px;
+}
+
+.sidebar-footer-grid {
+  display: grid;
+  gap: 5px;
+  font-size: 11px;
+}
+
+.sidebar-footer-row {
+  color: rgba(255, 255, 255, 0.32);
+  display: flex;
+  justify-content: space-between;
+}
+
+.sidebar-footer-value {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.app-main {
+  margin-left: 220px;
+  flex: 1;
+  padding: 2.5rem;
+  max-width: calc(100% - 220px);
+  min-height: 100vh;
+}
+
+.app-header {
+  margin-bottom: 28px;
+}
+
+.app-header-title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.app-header-accent {
+  width: 4px;
+  height: 28px;
+  background: #f59e0b;
+  border-radius: 2px;
+}
+
+.app-header-title {
+  font-size: 26px;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.025em;
+}
+
+.app-header-subtitle {
+  font-size: 13px;
+  color: #94a3b8;
+  padding-left: 14px;
+}
