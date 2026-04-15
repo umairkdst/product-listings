@@ -2,6 +2,8 @@
 
 A React application featuring an API-based product listing page with search/sort/pagination and a user registration form with validation.
 
+**Repository:** https://github.com/umairkdst/product-listings.git
+
 ## Features
 
 **Task 1: Product Listing**
@@ -61,3 +63,4 @@ src/
 - **State Management**: useState for local state, useCallback/useMemo for optimization
 - **API**: Mock service in productService.js
 - **Responsive**: Mobile-first CSS grid/flexbox design
+
